@@ -1,0 +1,9 @@
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'RetardedEnergy.transport_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RetardedEnergy.polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RetardedEnergy.cylinder_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RetardedEnergy.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RetardedEnergy.bondi_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RetardedEnergy.total_radiation' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  linearized Einstein divergence and ADM integrand, 100 Hessian jets
+PASS  quadratic Einstein tensor and shear correction, 120 polarization jets
